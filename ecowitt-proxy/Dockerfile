@@ -1,4 +1,4 @@
-FROM python:3.12-alpine3.24
+FROM python:3.15-alpine3.24
 
 WORKDIR /app
 RUN python -m pip install --no-cache-dir \
